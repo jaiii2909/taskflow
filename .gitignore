@@ -1,0 +1,10 @@
+node_modules/
+client/node_modules/
+client/build/
+data/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+.DS_Store
